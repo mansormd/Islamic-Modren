@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Islamic Modern</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="surah-toggle.css">
+</head>
+<body>
+
+  <!-- Qaybta havbar ka  -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+        <div class="logo-text">
+          <span class="logo-main">Islamic</span>
+          <span class="logo-accent">Modern</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#quran" class="nav-link">Quran</a></li>
+        <li><a href="#hadith" class="nav-link">Hadith</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Qaybta Right Controls -->
+      <div class="nav-controls">
+        <!-- Dark/Light -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Qaybta home ka  -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="geo geo-1"></div>
+      <div class="geo geo-2"></div>
+      <div class="geo geo-3"></div>
+      <div class="islamic-pattern"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-circle-dot"></i>
+          <span>Learn Islam Through Authentic Knowledge</span>
+        </div>
+
+        <h1 class="hero-title">
+          Welcome to our website<br />
+          <span class="highlight">Islamic Modern</span>
+        </h1>
+
+        <p class="hero-description">
+          Discover the beauty of Islam through the Holy Quran, authentic Hadith collections,
+          and educational resources designed to strengthen faith and understanding for
+          Muslims around the world.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#quran" class="btn btn-primary">
+            <i class="fas fa-book-open"></i>
+            Listen Quran
+          </a>
+          <a href="#hadith" class="btn btn-outline">
+            <i class="fas fa-scroll"></i>
+            Explore Hadith
+          </a>
+        </div>
+    </div>
+  </section>
+
+  <!-- Qaybta Quran ka  -->
+  <section class="section quran-section" id="quran">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fas fa-book-open"></i> Holy Scripture
+        </div>
+        <h2 class="section-title">Holy Quran</h2>
+        <p class="section-desc">
+          Read the Holy Quran with clarity and ease. Browse chapters, search verses,
+          and deepen your understanding through reliable translations and explanations.
+        </p>
+      </div>
+
+      <!-- Search -->
+      <div class="search-bar-wrap">
+        <div class="search-bar">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="surahSearch" placeholder="Search The Surah n/n" />
+        </div>
+      </div>
+
+      <!-- Popular Surahs -->
+      <h3 class="subsection-title">Popular Surahs</h3>
+      <div class="surah-list">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Qaybta xadiith ka -->
+  <section class="section hadith-section" id="hadith">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fas fa-scroll"></i> Prophet's Teachings
+        </div>
+        <h2 class="section-title">Authentic Hadith Collection</h2>
+        <p class="section-desc">
+          Explore authentic sayings and teachings of Prophet Muhammad ﷺ from trusted
+          Hadith collections that guide daily life and strengthen Islamic understanding.
+        </p>
+      </div>
+
+      <!-- Kutubta -->
+      <h3 class="subsection-title" style="margin-top:3rem">Featured Collections</h3>
+      <div class="books-grid">
+
+        <div class="book-card">
+          <div class="book-icon"><i class="fas fa-book"></i></div>
+          <div class="book-content">
+            <h4>Sahih al-Bukhari</h4>
+            <p>The most authentic collection of Hadith, compiled by Imam Muhammad al-Bukhari with rigorous scholarly standards.</p>
+            <a href="hadiith.html" class="read-link">Read Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-icon"><i class="fas fa-book"></i></div>
+          <div class="book-content">
+            <h4>Sahih Muslim</h4>
+            <p>Second most authentic Hadith collection, compiled by Imam Muslim ibn al-Hajjaj with precise chain verification.</p>
+            <a href="hadiith.html" class="read-link">Read Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-icon"><i class="fas fa-book"></i></div>
+          <div class="book-content">
+            <h4>Riyad as-Salihin</h4>
+            <p>Gardens of the Righteous — a comprehensive guide to Islamic morality and righteous living by Imam al-Nawawi.</p>
+            <a href="hadiith.html" class="read-link">Read Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-icon"><i class="fas fa-book"></i></div>
+          <div class="book-content">
+            <h4>40 Hadith Nawawi</h4>
+            <p>A carefully selected compilation of forty fundamental Hadiths covering the essentials of Islamic faith and practice.</p>
+            <a href="hadiith.html" class="read-link">Read Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Qaybta about ka -->
+  <section class="section about-section" id="about">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fas fa-info-circle"></i> Our Story
+        </div>
+        <h2 class="section-title">About Islamic Modern</h2>
+        <p class="section-desc">
+          Islamic Modern is a platform dedicated to providing authentic Islamic knowledge
+          in a simple, accessible, and modern format. Our goal is to help Muslims connect
+          with the Quran and Sunnah while promoting beneficial learning and spiritual growth.
+        </p>
+      </div>
+
+      <div class="mission-grid">
+
+        <div class="mission-card">
+          <div class="mission-icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3>Our Mission</h3>
+          <p>Deliver authentic Islamic content for everyone, everywhere — accessible, clear, and trustworthy.</p>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3>Our Vision</h3>
+          <p>Create a trusted global Islamic learning platform that serves Muslims in every corner of the world.</p>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-icon">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h3>Our Values</h3>
+          <p>Authenticity, Knowledge, Simplicity, and Excellence — the four pillars that guide everything we do.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Qaybta contact-->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fas fa-envelope"></i> Reach Out
+        </div>
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-desc">
+          Have questions, suggestions, or feedback? We'd love to hear from you.
+          Reach out and we'll respond as soon as possible.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <div class="info-text">
+              <span class="info-label">Email</span>
+              <span class="info-value">addbrobusiness@gmail.com</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div class="info-text">
+              <span class="info-label">Phone</span>
+              <span class="info-value">+252 612 22 10 48</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+            <div class="info-text">
+              <span class="info-label">Location</span>
+              <span class="info-value">Mogadishu, Somalia</span>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+            <div class="social-links">
+              <a href="https://www.facebook.com/mansuormd/" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://x.com/mnsourmd" target="_blank" class="social-link" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+              <a href="https://discord.com/channels/@me/1469404325947244594" target="_blank" class="social-link" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+              <a href="https://web.telegram.org/a/" target="_blank" class="social-link" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i>
+            Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-circle-check"></i>
+            Your message has been sent successfully!
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!--Qabyta footer ka -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand -->
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo">
+              <div class="logo-text">
+                <span class="logo-main">Islamic</span>
+                <span class="logo-accent">Modern</span>
+              </div>
+            </a>
+            <p class="footer-tagline">Providing authentic Islamic knowledge for Muslims around the world.</p>
+            <div class="social-links">
+              <a href="https://www.facebook.com/mansuormd/" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://x.com/mnsourmd" target="_blank" class="social-link" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+              <a href="https://discord.com/channels/@me/1469404325947244594" target="_blank" class="social-link" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+              <a href="https://web.telegram.org/a/" target="_blank" class="social-link" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="#quran"><i class="fas fa-chevron-right"></i> Quran</a></li>
+              <li><a href="#hadith"><i class="fas fa-chevron-right"></i> Hadith</a></li>
+              <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+              <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Resources -->
+          <div class="footer-links">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="https://discord.com/channels/1507607320530780180/1507607321935745197" target="_blank"><i class="fas fa-chevron-right"></i>Join Our Community</a></li>
+              <li><a href="https://dugsiiye.com/" target="_blank"><i class="fas fa-chevron-right"></i>Join Dugsiiye </a></li>
+              <li><a href="https://github.com/mansormd" target="_blank"><i class="fas fa-chevron-right"></i> Profile</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">© 2026 Islamic Modern. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="quran.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
